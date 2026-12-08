@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luca Macesanu</title>
+  <meta name="description" content="Luca Macesanu: robotics researcher at NYU working on structured representations for robot policy learning and adaptation.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="wrap">
+    <a class="brand" href="#">Luca Macesanu</a>
+    <div class="links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#teaching">Teaching</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- ============ ABOUT ============ -->
+  <header class="hero" id="about">
+    <div class="hero-text">
+      <h1>Luca Macesanu</h1>
+      <p class="role">M.S. Mechatronics &amp; Robotics, New York University</p>
+
+      <p>
+        I build robots that learn. My research asks how <strong>structured representations</strong>
+        (of an object's physical properties, of task progress, of the robot's own body, and of space)
+        can make robot policies learn faster and adapt better than scale alone.
+      </p>
+      <p>
+        At NYU I work with
+        <a href="https://lair-research-nyu.github.io/">Prof. Christopher Clark</a> in the LAIR Lab and
+        <a href="https://ai4ce.github.io/">Prof. Chen Feng</a> in the AI4CE Lab, on vision-language-action
+        models, spatial memory for mobile robots, and underwater manipulation in the field.
+        Before that, I did my B.S. in Electrical &amp; Computer Engineering at UT Austin, where I worked with
+        <a href="https://robertomartinmartin.com/">Prof. Roberto Martín-Martín</a> in the RobIn Lab
+        on curious, audiovisual robot exploration.
+      </p>
+      <!-- TODO: confirm or remove this line -->
+      <p class="callout">I am applying to robotics PhD programs this cycle.</p>
+
+      <div class="contact">
+        <a href="mailto:lucamacesanu@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/luca-macesanu">LinkedIn</a>
+        <!-- TODO: fill in, or delete the lines you don't want -->
+        <a href="#" class="todo">Google Scholar</a>
+        <a href="#" class="todo">GitHub</a>
+        <a href="#" class="todo">CV</a>
+      </div>
+    </div>
+
+    <!-- TODO: replace with assets/img/headshot.jpg -->
+    <div class="headshot" aria-label="Headshot placeholder">
+      <span>LM</span>
+    </div>
+  </header>
+
+  <!-- ============ HIGHLIGHTS ============ -->
+  <section id="news">
+    <h2>Highlights</h2>
+    <ul class="news">
+      <li><span class="tag award">Award</span> <strong>DejaView</strong> named Best Paper Finalist at the IROS 2026 SeMaNa Workshop.</li>
+      <li><span class="tag award">Award</span> <strong>CAVER</strong> won Best Poster at the 7th UK Robot Manipulation Workshop.</li>
+      <li><span class="tag conf">Paper</span> <strong>CAVER</strong> and <strong>MICoBot</strong> accepted to ICRA 2026.</li>
+      <li><span class="tag field">Field</span> Deployed learned manipulation policies on an underwater robot at the WWII wreck <em>Coralita X127</em> in Malta.</li>
+      <li><span class="tag conf">Paper</span> <strong>RoboArena</strong> published at CoRL 2025.</li>
+    </ul>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section id="research">
+    <h2>Research</h2>
+    <p class="lede">
+      Large robot datasets have taught policies a task's intent, but not the competence to finish it in a novel
+      or changing world. Humans learn from far less experience because our brains are built with structure for
+      navigation, planning, motor coordination and continual learning. I study how to give robots similar structure:
+    </p>
+    <div class="themes">
+      <div class="theme">
+        <h3>Curious multimodal exploration</h3>
+        <p>Robots that pick what to touch next to learn how the world sounds and feels. (CAVER)</p>
+      </div>
+      <div class="theme">
+        <h3>Progress-aware policy adaptation</h3>
+        <p>Retrieving context by task progress rather than visual similarity, so VLAs generalize to unseen tasks. (VICTR, Pi-Atlas)</p>
+      </div>
+      <div class="theme">
+        <h3>Spatial memory &amp; grounding</h3>
+        <p>Compact, metric-free memories that keep up with environments that change. (DejaView)</p>
+      </div>
+      <div class="theme">
+        <h3>Robot learning in the field</h3>
+        <p>Taking imitation learning underwater, and building open hardware platforms. (Embodied at Sea, MABEL)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="note">* equal contribution</p>
+
+    <article class="pub">
+      <img src="assets/img/caver.jpg" alt="Franka robot arm tapping household objects with a custom impact tool">
+      <div>
+        <h3>CAVER: Curious Audiovisual Exploring Robot</h3>
+        <p class="authors"><b>L. Macesanu*</b>, B. Folefack*, S. Singh, R. Ray, B. Abbatematteo, R. Martín-Martín</p>
+        <p class="venue">
+          <span class="tag conf">ICRA 2026</span>
+          <span class="tag ws">Uncertainty in Open-World Robotics Workshop, ICRA 2026</span>
+          <span class="tag award">Best Poster, 7th UK Robot Manipulation Workshop</span>
+        </p>
+        <p class="tldr">A robot that uses visual curiosity to decide which objects to tap, building an audiovisual representation 2.5× faster than uniform sampling. It reaches 87% material-classification accuracy and can replay melodies by ear.</p>
+        <p class="plinks">
+          <a href="https://arxiv.org/abs/2511.07619">arXiv</a>
+          <a href="https://robin-lab.cs.utexas.edu/CAVER">Project page</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="fit" src="assets/img/victr.jpg" alt="VICTR overview: in-context value estimate and new-task progress results">
+      <div>
+        <h3>VICTR: Value-Informed Context Retrieval for Vision-Language-Action Models</h3>
+        <p class="authors"><b>L. Macesanu*</b>, T. Zhang*, A. Patil, A. Sharma, K. Angers, C. Clark, C. Feng, J. Zhang</p>
+        <p class="venue">
+          <span class="tag ws">Continually Self-Improving Robots Workshop, CoRL 2026</span>
+          <span class="tag review">Under review: ICRA 2027</span>
+        </p>
+        <p class="tldr">Adapts a VLA through in-context learning by retrieving demonstration segments by estimated task progress instead of visual similarity. On unseen tasks it succeeds 25% of the time, against 15% for the strongest prior in-context method.</p>
+        <p class="plinks">
+          <a href="https://arxiv.org/html/2611.08698v1">arXiv</a>
+          <a href="https://ai4ce.github.io/VICTR/">Project page</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img src="assets/img/embodied_at_sea.jpg" alt="BlueROV2 underwater robot approaching a shipwreck">
+      <div>
+        <h3>Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation</h3>
+        <p class="authors">G. Perez-Haiek*, <b>L. Macesanu*</b>, K. Angers, T. Gambin, C. Clark</p>
+        <p class="venue">
+          <span class="tag ws">ROSE Workshop, IROS 2026</span>
+          <span class="tag review">Under review: ICRA 2027</span>
+        </p>
+        <p class="tldr">ACT and SmolVLA policies trained and deployed on a BlueROV2 at a marina and at a WWII wreck in Malta, studying where behavior cloning breaks down in marine conservation tasks.</p>
+        <p class="plinks">
+          <a href="https://arxiv.org/pdf/2610.38199">arXiv</a>
+          <a href="https://lair-research-nyu.github.io/Embodied-at-Sea/">Project page</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="fit" src="assets/img/dejaview.jpg" alt="Graph-based environmental representation with places linked across time">
+      <div>
+        <h3>DejaView: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments</h3>
+        <p class="authors">J. Zhang*, <b>L. Macesanu*</b>, G. Perez-Haiek, P. Sukhadwala, M. Imam, C. Feng</p>
+        <p class="venue">
+          <span class="tag ws">SeMaNa Workshop, IROS 2026</span>
+          <span class="tag award">Best Paper Finalist</span>
+          <span class="tag review">Targeting CVPR 2027</span>
+        </p>
+        <p class="tldr">A topological place-graph memory that tracks objects as scenes change, outperforming ConceptGraphs by 54.2% in dynamic environments.</p>
+        <p class="plinks">
+          <a href="https://openreview.net/pdf?id=DtTXgEIVJp">Paper</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img src="assets/img/mabel.jpg" alt="MABEL anthropomorphic mobile bimanual robot">
+      <div>
+        <h3>MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning</h3>
+        <p class="authors">Q. Cheng, R. Khorrambakht, M. Kabouri, Q. Nguyen, <b>L. Macesanu</b>, H. Zhou, Y. Wang, L. Righetti</p>
+        <p class="venue">
+          <span class="tag ws">Late Breaking Results, IROS 2026</span>
+          <span class="tag review">Under review: RA-L</span>
+        </p>
+        <p class="tldr">An open-source, 56-DoF mobile bimanual robot with dexterous hands and active perception, built for under $10k.</p>
+        <p class="plinks">
+          <a href="https://arxiv.org/abs/2611.04083">arXiv</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="fit" src="assets/img/mixed_initiative.jpg" alt="MICoBot overview: deciding whether the robot or human performs each step">
+      <div>
+        <h3>Mixed-Initiative Dialog for Human-Robot Collaborative Manipulation</h3>
+        <p class="authors">A. Yu, C. Li, <b>L. Macesanu</b>, A. Balaji, R. Ray, R. Mooney, R. Martín-Martín</p>
+        <p class="venue">
+          <span class="tag conf">ICRA 2026</span>
+        </p>
+        <p class="tldr">MICoBot, a system in which both the robot and the human can start and negotiate who does each step of a long-horizon task.</p>
+        <p class="plinks">
+          <a href="https://arxiv.org/abs/2508.05535">arXiv</a>
+          <a href="https://robin-lab.cs.utexas.edu/MicoBot/">Project page</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="pub">
+      <img class="fit" src="assets/img/roboarena.jpg" alt="RoboArena distributed network of evaluators producing a policy ranking">
+      <div>
+        <h3>RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies</h3>
+        <p class="authors">P. Atreya, K. Pertsch, T. Lee, …, <b>L. Macesanu</b>, …, R. Martín-Martín, …, C. Finn, S. Levine</p>
+        <p class="venue">
+          <span class="tag conf">CoRL 2025</span>
+        </p>
+        <p class="tldr">Crowd-sourced, double-blind pairwise evaluation of generalist robot policies across a distributed network of labs.</p>
+        <p class="plinks">
+          <a href="https://arxiv.org/abs/2506.18123">arXiv</a>
+          <a href="https://robo-arena.github.io/">Project page</a>
+        </p>
+      </div>
+    </article>
+
+    <h3 class="subhead">In preparation</h3>
+    <ul class="prep">
+      <li><b>Pi-Atlas</b>: Spatially Grounded Actor-Critic Architectures for Vision-Language-Action Models.
+        <span class="authors"><b>L. Macesanu</b>, A. Patil, A. Sharma, I. Cholakov, Z. Pan, C. Clark, C. Feng, J. Zhang.</span>
+        <span class="tag review">Targeting RSS 2027</span></li>
+      <li><b>World-Model Search at Critical Moments Toward Real-World RL</b>.
+        <span class="authors">K. Angers, A. Sharma, R. Khorrambakht, <b>L. Macesanu</b>, J. Amigo, A. Patil, C. Clark, L. Righetti.</span>
+        <span class="tag review">Targeting RSS 2027</span></li>
+      <li><b>Counterpoint</b>: Real-to-Sim-to-Real VLA Adaptation for Decentralized Robot Collaboration.
+        <span class="authors">L. Jain, <b>L. Macesanu</b>, A. Sivakumar, A. Patil, C. Clark.</span>
+        <span class="tag review">Targeting RSS 2027</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="item">
+        <div class="when">2026 – now</div>
+        <div><b>LAIR Lab, NYU</b> · Graduate Researcher, advised by Prof. Christopher Clark
+          <p>Field-deployed VLA policies underwater in Malta; real2sim with Gaussian splatting; reward-guided in-context learning.</p></div>
+      </div>
+      <div class="item">
+        <div class="when">2025 – now</div>
+        <div><b>AI4CE Lab, NYU</b> · Graduate Researcher, advised by Prof. Chen Feng
+          <p>Dynamic topological spatial memory; built YOR and XLeRobot mobile manipulators; co-designed MABEL.</p></div>
+      </div>
+      <div class="item">
+        <div class="when">2023 – 2025</div>
+        <div><b>RobIn Lab, UT Austin</b> · Undergraduate Researcher, advised by Prof. Roberto Martín-Martín
+          <p>Curious audiovisual exploration (CAVER); perception pipelines; maintained the TIAGo and GR-1 humanoid.</p></div>
+      </div>
+      <div class="item">
+        <div class="when">Summer 2024</div>
+        <div><b>Southwest Research Institute</b> · Student Analyst, Defense &amp; Intelligence Solutions</div>
+      </div>
+      <div class="item">
+        <div class="when">2023 – 2024</div>
+        <div><b>Texas Inventionworks</b> · Projects Lead &amp; co-founder of Texas Robo Rumble, UT's first combat robotics competition (300+ students, 50+ teams)</div>
+      </div>
+      <div class="item">
+        <div class="when">Summer 2023</div>
+        <div><b>Applied Research Laboratories, UT Austin</b> · Summer Honors Intern, video prediction on sonar data</div>
+      </div>
+    </div>
+
+    <h3 class="subhead">Education</h3>
+    <div class="timeline">
+      <div class="item">
+        <div class="when">2025 – 2027</div>
+        <div><b>New York University</b> · M.S. Mechatronics &amp; Robotics</div>
+      </div>
+      <div class="item">
+        <div class="when">2021 – 2025</div><!-- TODO: confirm start year -->
+        <div><b>The University of Texas at Austin</b> · B.S. Electrical &amp; Computer Engineering, minor in Robotics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEACHING ============ -->
+  <section id="teaching">
+    <h2>Teaching &amp; Mentoring</h2>
+    <ul class="plain">
+      <li><b>Foundations of Robotics</b> (NYU, graduate) · Course Assistant, 2026. Co-developed a project-based curriculum on 20 LeKiwi mobile manipulators with MuJoCo and ROS 2.</li>
+      <li><b>NYU mBODY Program</b> · Graduate Mentor, 2026. Mentored 8 high-school students building autonomous cube-stacking robots.</li>
+      <li><b>Robot Learning</b> (UT Austin, undergraduate) · Lead TA, 2024–2025.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>© 2026 Luca Macesanu</p>
+</footer>
+
+</body>
+</html>
