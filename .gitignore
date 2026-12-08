@@ -1,2 +1,4 @@
 # Reference materials, kept private
 *.pdf
+# Public CV (phone number removed)
+!assets/cv/Macesanu_CV.pdf
