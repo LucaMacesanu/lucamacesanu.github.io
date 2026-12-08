@@ -99,6 +99,11 @@ h3 { font-size: 1.02rem; margin: 0 0 .25rem; line-height: 1.35; }
   width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px;
   border: 1px solid var(--line); background: #fff;
 }
+.pub .ph {
+  aspect-ratio: 4 / 3; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--accent-soft); color: var(--accent);
+  display: grid; place-items: center; font-family: var(--serif); font-size: 1.3rem; font-weight: 600;
+}
 .pub img.fit { object-fit: contain; padding: 4px; }
 .authors { margin: 0 0 .35rem; font-size: .92rem; color: var(--muted); }
 .authors b { color: var(--fg); }
