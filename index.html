@@ -59,9 +59,94 @@
     </div>
   </header>
 
-  <!-- ============ HIGHLIGHTS ============ -->
-  <section id="news">
-    <h2>Highlights</h2>
+  <!-- ============ RESEARCH ============ -->
+  <section id="research">
+    <h2>Research</h2>
+
+    <!-- Slideshow. Each <li class="slide"> is one slide; add, remove or reorder freely.
+         Kinds: data-kind="video" | "highlight" | "interview" (sets the label colour).
+         Interview template (YouTube). Replace VIDEO_ID in both places:
+      <li class="slide" data-kind="interview">
+        <div class="media">
+          <button class="yt" type="button" data-yt="VIDEO_ID" aria-label="Play interview">
+            <img src="https://i.ytimg.com/vi/VIDEO_ID/hqdefault.jpg" alt="" loading="lazy">
+            <span class="play" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="cap">
+          <span class="kind">Interview</span>
+          <h3>Outlet or show name</h3>
+          <p>One line on what the interview covers.</p>
+          <a href="https://www.youtube.com/watch?v=VIDEO_ID">Watch on YouTube</a>
+        </div>
+      </li>
+    -->
+    <div class="show" id="show" aria-roledescription="carousel" aria-label="Featured research">
+      <ul class="track" id="track">
+        <li class="slide" data-kind="highlight" aria-roledescription="slide">
+          <div class="media"><video muted loop playsinline preload="none" poster="assets/video/malta.jpg" src="assets/video/malta.mp4" aria-label="A wall of underwater robot rollouts"></video></div>
+          <div class="cap">
+            <span class="kind">Field highlight</span>
+            <h3>Robot learning on a WWII shipwreck</h3>
+            <p>In Malta we trained and deployed imitation-learning policies on an underwater robot, at a marina and at the wreck of the <em>Coralita X127</em>. Each tile is one autonomous rollout.</p>
+            <a href="https://lair-research-nyu.github.io/Embodied-at-Sea/">Embodied at Sea</a>
+          </div>
+        </li>
+        <li class="slide" data-kind="video" aria-roledescription="slide">
+          <div class="media"><video muted loop playsinline preload="none" poster="assets/video/caver.jpg" src="assets/video/caver.mp4" aria-label="Robot arm tapping cups and tins on a table"></video></div>
+          <div class="cap">
+            <span class="kind">Project video</span>
+            <h3>CAVER: a robot that taps to learn</h3>
+            <p>Guided by visual curiosity, CAVER chooses which objects to strike with a custom impact tool and learns what they sound like. Best Poster at the UK Robot Manipulation Workshop.</p>
+            <a href="https://robin-lab.cs.utexas.edu/CAVER">Project page</a>
+          </div>
+        </li>
+        <li class="slide" data-kind="video" aria-roledescription="slide">
+          <div class="media"><video muted loop playsinline preload="none" poster="assets/video/victr.jpg" src="assets/video/victr.mp4" aria-label="Four-panel comparison of policies on a peg task"></video></div>
+          <div class="cap">
+            <span class="kind">Project video</span>
+            <h3>VICTR on a task it has never seen</h3>
+            <p>Given one reference demonstration, VICTR (top right) puts the square on the peg, while the π0.5 baseline and vision-based retrieval (bottom) miss.</p>
+            <a href="https://ai4ce.github.io/VICTR/">Project page</a>
+          </div>
+        </li>
+        <li class="slide" data-kind="video" aria-roledescription="slide">
+          <div class="media"><video muted loop playsinline preload="none" poster="assets/video/mabel.jpg" src="assets/video/mabel.mp4" aria-label="Humanoid mobile robot doing household chores by teleoperation"></video></div>
+          <div class="cap">
+            <span class="kind">Project video</span>
+            <h3>MABEL around the house</h3>
+            <p>An open, 56-DoF mobile bimanual robot built for under $10k, teleoperated through fridge, laundry and dishwasher tasks.</p>
+            <a href="https://robotmabel.github.io/website/">Project page</a>
+          </div>
+        </li>
+        <li class="slide" data-kind="video" aria-roledescription="slide">
+          <div class="media"><video muted loop playsinline preload="none" poster="assets/video/micobot.jpg" src="assets/video/micobot.mp4" aria-label="Mobile manipulator working beside a person on a couch"></video></div>
+          <div class="cap">
+            <span class="kind">Project video</span>
+            <h3>MICoBot: deciding who does what</h3>
+            <p>The robot and a person talk through a long task and negotiate which steps each of them takes on. A user-study reenactment, sped up.</p>
+            <a href="https://robin-lab.cs.utexas.edu/MicoBot/">Project page</a>
+          </div>
+        </li>
+        <li class="slide" data-kind="highlight" aria-roledescription="slide">
+          <div class="media"><video muted loop playsinline preload="none" poster="assets/video/roboarena.jpg" src="assets/video/roboarena.mp4" aria-label="Grid of robot evaluations from many labs"></video></div>
+          <div class="cap">
+            <span class="kind">Highlight</span>
+            <h3>RoboArena at CoRL 2025</h3>
+            <p>A distributed, double-blind benchmark where labs around the world compare generalist robot policies head to head.</p>
+            <a href="https://robo-arena.github.io/">Project page</a>
+          </div>
+        </li>
+      </ul>
+      <div class="controls">
+        <button class="ctl" id="prev" type="button" aria-label="Previous slide">&#8592;</button>
+        <div class="dots" id="dots"></div>
+        <button class="ctl" id="next" type="button" aria-label="Next slide">&#8594;</button>
+        <button class="ctl pause" id="pause" type="button" aria-label="Pause slideshow">Pause</button>
+      </div>
+    </div>
+
+    <h3 class="subhead">Highlights</h3>
     <ul class="news">
       <li><span class="tag award">Award</span> <strong>DejaView</strong> named Best Paper Finalist at the IROS 2026 SeMaNa Workshop.</li>
       <li><span class="tag award">Award</span> <strong>CAVER</strong> won Best Poster at the 7th UK Robot Manipulation Workshop.</li>
@@ -69,11 +154,8 @@
       <li><span class="tag field">Field</span> Deployed learned manipulation policies on an underwater robot at the WWII wreck <em>Coralita X127</em> in Malta.</li>
       <li><span class="tag conf">Paper</span> <strong>RoboArena</strong> published at CoRL 2025.</li>
     </ul>
-  </section>
 
-  <!-- ============ RESEARCH ============ -->
-  <section id="research">
-    <h2>Research</h2>
+    <h3 class="subhead">Research directions</h3>
     <p class="lede">
       Large robot datasets have taught policies a task's intent, but not the competence to finish it in a novel
       or changing world. Humans learn from far less experience because our brains are built with structure for
@@ -301,6 +383,8 @@
 <footer class="wrap">
   <p>© 2026 Luca Macesanu</p>
 </footer>
+
+<script src="show.js"></script>
 
 </body>
 </html>
